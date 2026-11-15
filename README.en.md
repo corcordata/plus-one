@@ -42,8 +42,8 @@ On the desktop it is a dedicated Chrome; on the phone it is an iOS component. Th
 ### Desktop only
 
 - **Find subtitles**: the butler searches opensubtitles by title; tap one to load it. Search with the English title.
-- **Subtitles align themselves** (needs a Gemini key): once subtitles are loaded and the film has played for twenty seconds, it listens to a stretch of dialogue, works out how many seconds the file is off, and shifts it. A release with a longer or shorter intro still lines up; only after three failed listens does it hand over to the buttons.
-- **They can hear** (optional, needs a Gemini key): the last fifteen seconds of audio go out for a listen: "the music tightened", "someone is crying": delivered with the doorbell.
+- **Subtitles align themselves** (needs a little help from Gemini): once subtitles are loaded and the film has played for twenty seconds, it listens to a stretch of dialogue, works out how many seconds the file is off, and shifts it. A release with a longer or shorter intro still lines up; only after three failed listens does it hand over to the buttons.
+- **They can hear** (optional, needs a little help from Gemini): the last fifteen seconds of audio go out for a listen: "the music tightened", "someone is crying": delivered with the doorbell.
 - **Starts with the system**: `node launcher/install.js` installs it in one line; the butler restarts itself if it dies or its connections wedge, and launches the dedicated Chrome when it is missing. `127.0.0.1:8790/health` is the health light. A local backup of film cards is kept too.
 - Zero dependencies: Node 22's built-in fetch, WebSocket and `node:test` are all it needs.
 
